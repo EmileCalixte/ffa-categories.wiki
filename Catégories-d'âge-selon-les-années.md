@@ -17,8 +17,8 @@ Cette page recense les archives des documentations officielles concernant les ca
   - Les catégories Vétérans sont renommées Masters, et la catégorie Masters 5 apparaît. Auparavant, la dernière catégorie était Vétérans 4
 - [2015 (du 1er novembre 2014 au 31 octobre 2015)](https://github.com/user-attachments/files/18512067/2015.pdf)
 - [2014 (du 1er novembre 2013 au 31 octobre 2014)](https://github.com/user-attachments/files/18512094/2014.pdf)
-  - La saison athlétique débute au 1er novembre de l'année N-1 au lieu du 1er janvier de l'année N
 - [2013 (du 1er janvier 2013 au 31 octobre 2013)](https://github.com/user-attachments/files/18512400/2013.pdf)
+  - La saison athlétique débute au 1er novembre de l'année N-1 au lieu du 1er janvier de l'année N (cf [la liste de 2013 au 27 novembre 2013](https://github.com/user-attachments/files/18512289/2013-11-27.pdf) qui affiche les catégories de 2014)
 - [2012](https://github.com/user-attachments/files/18512121/2012.pdf)
 
 
