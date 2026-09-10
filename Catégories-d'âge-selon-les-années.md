@@ -1,5 +1,6 @@
 Cette page recense les archives des documentations officielles concernant les catégories d'âge selon les années, et indique les changements majeurs ayant eu lieu.
 
+- [2027 (du 1er septembre 2026 au 31 août 2027)](https://github.com/user-attachments/files/32068458/2027.pdf)
 - [2026 (du 1er septembre 2025 au 31 août 2026)](https://github.com/user-attachments/files/31678669/2026.pdf)
 - [2025 (du 1er septembre 2024 au 31 août 2025)](https://github.com/user-attachments/files/18511856/2025.pdf)
   - La catégorie Masters passe du code "VE" au code "MA"
